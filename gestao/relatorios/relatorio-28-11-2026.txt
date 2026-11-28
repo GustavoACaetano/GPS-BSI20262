@@ -1,0 +1,22 @@
+Cards: 14/14 = 100.0%
+
+  Product Backlog             0  (0.0%)
+  Backlog                     0  (0.0%)
+  A Fazer                     0  (0.0%)
+  Em andamento                0  (0.0%)
+  Revisão de código           0  (0.0%)
+  Fase de teste               0  (0.0%)
+  Concluído 🎉               14  (100.0%)
+
+Itens de checklist: 26/33 = 78.8%
+
+--- Estimativa ---
+Projeto criado em: 15/10/2026
+Semanas trabalhadas: 3 (semanas com cards concluídos; use --semanas=N para ajustar)
+Ritmo: 4.7 cards/semana trabalhada
+Restantes: 0 cards
+Faltam ~0.0 semana(s) de trabalho nesse ritmo
+Término previsto, trabalhando toda semana a partir de hoje: 28/11/2026
+
+--- Metas do MVP ---
+Não foi possível ler as métricas em http://localhost:3000/api/metricas (fetch failed).
