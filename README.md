@@ -19,7 +19,7 @@ Projeto da disciplina de Gerência de Projetos de Software (IFES — Campus Serr
 - [Documentação](#documentação)
 - [Equipe](#equipe)
 
-## Estrutura do repositório
+## Estrutura do repositório 
 
 ```text
 .
